@@ -1,1 +1,50 @@
-<h1>Hello</h1>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+
+<style>
+html,body{
+margin:0;
+padding:0;
+width:100%;
+height:100%;
+background:black;
+overflow:hidden;
+}
+
+#ghost{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+animation:shake 0.08s infinite;
+}
+
+@keyframes shake{
+0%{transform:translate(8px,6px);}
+25%{transform:translate(-8px,-6px);}
+50%{transform:translate(8px,-8px);}
+75%{transform:translate(-8px,8px);}
+100%{transform:translate(0,0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<img id="ghost" src="https://i.imgur.com/UG6K8gN.jpeg">
+
+<script>
+setTimeout(function(){
+document.getElementById("ghost").style.display="block";
+},3000);
+</script>
+
+</body>
+</html>
